@@ -6,7 +6,11 @@ A QR code scanner that runs entirely on a **Seeed Studio XIAO ESP32S3 Sense**. T
 
 ## Demo video
 
-<!-- Drag XIAO_QRTEST.mp4 here in GitHub's editor; GitHub turns it into a video player. -->
+
+
+https://github.com/user-attachments/assets/02f73b84-f9a5-4602-b4a4-efc69892f539
+
+
 
 ## Features
 
